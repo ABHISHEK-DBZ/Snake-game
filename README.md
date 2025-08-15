@@ -1,14 +1,18 @@
-# Snake Game
+# 3D Snake Game
 
-A classic Snake game built with HTML, CSS, and JavaScript. This project demonstrates front-end web development skills and game logic implementation.
+A modern take on the classic Snake game built with HTML, CSS, and JavaScript. This project features stunning 3D-like animations and fully responsive design that works on all devices. It demonstrates advanced front-end web development skills and game logic implementation.
 
 ## Features
 
-- Responsive design that works on desktop and mobile devices
+- Stunning 3D visual effects with dynamic animations and particle systems
+- Fully responsive design that adapts to all screen sizes (mobile, tablet, desktop, and large displays)
+- Animated welcome screen with interactive elements
+- Dynamic food with pulsating effects and particle emissions
+- Snake with realistic eyes that follow movement direction
+- Dramatic game over screen with explosion animations
 - Score tracking with local storage for high score persistence
 - Gradually increasing difficulty as your score grows
 - Pause/resume functionality
-- Game over screen with final score display
 - Clean, modern UI with intuitive controls
 
 ## How to Play
@@ -32,10 +36,20 @@ A classic Snake game built with HTML, CSS, and JavaScript. This project demonstr
 ## Technical Implementation
 
 The game uses:
-- HTML5 Canvas for rendering
-- CSS3 for styling and responsive design
-- Vanilla JavaScript for game logic
+- HTML5 Canvas for rendering with advanced drawing techniques
+- CSS3 for styling with modern features like:
+  - CSS Variables
+  - Flexbox layout
+  - CSS Animations and Keyframes
+  - 3D Transforms and Perspective
+  - Media Queries for responsive design
+- Vanilla JavaScript for game logic including:
+  - Canvas animation using requestAnimationFrame
+  - Particle system for visual effects
+  - Dynamic gradient generation
+  - Responsive canvas sizing
 - Local Storage API for saving high scores
+- Google Fonts (Orbitron) for futuristic typography
 
 ## Project Structure
 
